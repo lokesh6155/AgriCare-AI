@@ -711,6 +711,88 @@ button[kind="primary"]:hover {
     font-weight: 800;
 }
 
+
+/* AgriCare AI visual refresh v1 */
+:root {
+    --agri-green: #167a3d;
+    --agri-deep: #105b30;
+    --agri-mint: #eaf7ee;
+}
+[data-testid="stAppViewContainer"] {
+    background:
+      radial-gradient(circle at 8% 0%, rgba(47, 160, 91, .09), transparent 28rem),
+      linear-gradient(180deg, #f7fbf8 0%, #f2f8f3 100%);
+}
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #edf8f0 0%, #e4f2e8 100%);
+    border-right: 1px solid #d2e7d8;
+}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #285b3b;
+}
+.block-container {
+    max-width: 1440px;
+}
+h1, h2, h3 {
+    letter-spacing: -0.025em;
+}
+h1 {
+    color: #124f2b;
+    font-weight: 850;
+}
+h2, h3 {
+    color: #1c6338;
+    font-weight: 750;
+}
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #ffffff, #eff9f1);
+    border: 1px solid #d4ead9;
+    border-radius: 18px;
+    padding: 16px 18px;
+    box-shadow: 0 8px 22px rgba(20, 91, 48, .06);
+}
+[data-testid="stMetricLabel"] {
+    color: #52725d;
+    font-weight: 650;
+}
+[data-testid="stMetricValue"] {
+    color: #146536;
+    font-weight: 850;
+}
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: #d5e9da !important;
+    border-radius: 18px !important;
+    box-shadow: 0 7px 20px rgba(24, 89, 48, .045);
+}
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid #d8e9dc;
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 12px 12px 0 0;
+    padding: 10px 16px;
+    color: #356648;
+    font-weight: 650;
+}
+.stTabs [aria-selected="true"] {
+    background: #e5f5e9;
+    color: #145c2e;
+}
+[data-testid="stFileUploader"] section {
+    background: #f6fcf7;
+    border: 1.5px dashed #9bc9a7;
+    border-radius: 18px;
+}
+[data-testid="stAlert"] {
+    border-radius: 14px;
+}
+.stButton > button {
+    border-radius: 13px;
+    min-height: 48px;
+    font-weight: 700;
+}
+footer { visibility: hidden; }
+
 </style>
 """, unsafe_allow_html=True)
 
